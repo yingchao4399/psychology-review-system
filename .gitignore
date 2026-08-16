@@ -1,0 +1,5 @@
+.local/
+.tmp-codex/
+node_modules/
+dist/
+*.tsbuildinfo

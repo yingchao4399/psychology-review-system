@@ -1,0 +1,34 @@
+{
+  "name": "psychology-review-platform",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start:app": "node scripts/start-app.cjs",
+    "dev": "vite",
+    "server": "node server/index.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:smoke": "node scripts/smoke-test.cjs",
+    "check:text": "node scripts/check-text-integrity.cjs",
+    "check": "node --check server/index.mjs && node scripts/check-text-integrity.cjs && vitest run && tsc -b && vite build"
+  },
+  "dependencies": {
+    "jszip": "latest",
+    "lucide": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "latest",
+    "playwright": "^1.61.1",
+    "typescript": "latest",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}
+
